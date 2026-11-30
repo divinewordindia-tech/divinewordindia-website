@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DIVINE WORD – God's Word. Truth. Hope. Life.</title>
+<meta name="description" content="DIVINE WORD is a Bible-based Christian ministry from Odisha, India, sharing God's Word, the truth of Jesus Christ, faith, hope and love.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DIVINE WORD – God's Word. Truth. Hope. Life.">
+<meta property="og:description" content="Discover the Truth. Experience the Word. Live by Faith.">
+<meta property="og:url" content="https://www.divinewordindia.com/">
+<!-- Add og-image.jpg (1200x630) next to index.html, then uncomment: -->
+<!-- <meta property="og:image" content="og-image.jpg"> -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b1f3a'/%3E%3Cpath d='M14 5h4v8h8v4h-8v10h-4V17H6v-4h8z' fill='%23c9a54a'/%3E%3C/svg%3E">
+<style>
+/* ===== Design tokens (change colours here) ===== */
+:root{--navy:#0b1f3a;--navy2:#14315a;--gold:#c9a54a;--ivory:#faf6ec;--bg:#fff;--bg2:#f4f2ee;--text:#1b2433;--muted:#5d6676;--line:#e3dfd5;--card:#fff;
+--serif:Georgia,"Noto Serif Oriya","Noto Serif",serif;--sans:system-ui,-apple-system,"Segoe UI","Noto Sans Oriya",Roboto,sans-serif}
+[data-theme=dark]{--bg:#0a1626;--bg2:#0f2038;--text:#e9e6dd;--muted:#a3adbd;--line:#223656;--card:#122440;--ivory:#0f2038}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.65 var(--sans);background:var(--bg);color:var(--text)}
+h1,h2,h3{font-family:var(--serif);line-height:1.2;margin:0 0 .5em;font-weight:600}
+h2{font-size:clamp(1.7rem,4vw,2.4rem)}a{color:inherit}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}section{padding:72px 0}.alt{background:var(--bg2)}
+.lead{color:var(--muted);max-width:60ch}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;border:1.5px solid var(--gold);background:var(--gold);color:var(--navy);font-weight:600;text-decoration:none;cursor:pointer;font-size:1rem;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}.btn.ghost{background:transparent;color:inherit}
+.hero .btn.ghost{color:#fff;border-color:#fff8}
+/* nav */
+header{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:700;letter-spacing:.12em;text-decoration:none}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}.nav a{text-decoration:none;font-size:.95rem}.nav ul a:hover{color:var(--gold)}
+.icon-btn{background:none;border:0;color:inherit;cursor:pointer;padding:8px;display:inline-flex}
+#menuBtn{display:none}
+@media(max-width:820px){#menuBtn{display:inline-flex}.nav ul{display:none;position:absolute;top:64px;left:0;right:0;background:var(--navy);flex-direction:column;padding:16px 20px;gap:14px}.nav ul.open{display:flex}}
+/* hero */
+.hero{background:radial-gradient(ellipse at 75% 20%,#c9a54a33,transparent 55%),linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;padding:110px 0 90px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:6%;top:50%;width:260px;height:340px;transform:translateY(-50%);background:linear-gradient(var(--gold),var(--gold)) 50% 0/12px 100% no-repeat,linear-gradient(var(--gold),var(--gold)) 50% 30%/150px 12px no-repeat;opacity:.13}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem);max-width:15ch;animation:rise .9s ease both}
+.hero p{max-width:58ch;color:#d5dbe6}.tag{color:var(--gold);letter-spacing:.06em;margin:0 0 14px}
+.verse{margin-top:40px;border-left:3px solid var(--gold);padding-left:18px;font-family:var(--serif);font-style:italic;max-width:56ch}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:1.25rem;margin:0}.meta{font-size:.85rem;color:var(--muted)}.chip{align-self:flex-start;font-size:.8rem;padding:2px 10px;border-radius:99px;background:var(--bg2);border:1px solid var(--line)}
+.card .btn{align-self:flex-start;margin-top:auto;padding:8px 18px;font-size:.9rem}
+.demo{font-size:.75rem;color:var(--gold)}
+/* library */
+.tools{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 28px}
+input,select,textarea{font:inherit;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text);width:100%}
+.tools input{flex:2 1 240px}.tools select{flex:1 1 180px}
+/* reader */
+#reader{display:none}.article{max-width:70ch;margin:auto;font-family:var(--serif);font-size:1.15rem;line-height:1.85}
+.article h1{font-size:clamp(2rem,5vw,3rem)}.actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 28px;font-family:var(--sans)}
+.article blockquote{margin:1.5em 0;padding-left:18px;border-left:3px solid var(--gold);font-style:italic}
+/* video */
+.video{aspect-ratio:16/9;background:linear-gradient(135deg,var(--navy),var(--navy2));border-radius:12px;position:relative;overflow:hidden;display:grid;place-items:center;color:#fff;text-align:center}
+.video img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.video span{position:relative;background:#0009;padding:6px 12px;border-radius:8px;font-size:.85rem}
+.fv{text-align:center}.fv .lead{margin:0 auto 28px}
+.player{max-width:880px;margin:0 auto 28px;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:var(--navy);box-shadow:0 0 0 2px var(--gold),0 18px 40px #0b1f3a40}
+.player iframe{width:100%;height:100%;border:0;display:block}
+.fv .btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+/* verse of the day */
+.votd{text-align:center;background:var(--navy);color:#fff}.votd blockquote{font:italic clamp(1.3rem,3vw,1.9rem)/1.5 var(--serif);max-width:30ch;margin:0 auto 12px}.votd cite{color:var(--gold)}
+/* contact */
+form{display:grid;gap:14px;max-width:560px}label{font-size:.9rem;font-weight:600}.note{font-size:.85rem;color:var(--muted)}#formMsg{min-height:1.4em}
+/* founder */
+.founder{display:grid;grid-template-columns:minmax(240px,380px) 1fr;gap:48px;align-items:center}
+.portrait{position:relative;border-radius:18px}.portrait::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:2px solid var(--gold);border-radius:18px;z-index:0}
+.portrait img,.ph{position:relative;z-index:1;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:18px;display:block}
+.ph{display:grid;place-items:center;background:linear-gradient(135deg,var(--navy),var(--navy2));color:var(--gold);font:600 1rem var(--sans);text-align:center;padding:12px}
+.founder blockquote{font:1.3rem/1.7 var(--serif);margin:0 0 20px}.role{color:var(--gold);font-weight:600;margin:0}
+@media(max-width:760px){.founder{grid-template-columns:1fr;gap:36px}.portrait{max-width:340px;margin:0 auto 0 0}}
+/* gallery */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}.filters button{padding:7px 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:inherit;cursor:pointer;font:inherit;font-size:.9rem}.filters button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--gold)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.tile{padding:0;border:0;background:var(--card);border-radius:16px;overflow:hidden;cursor:pointer;text-align:left;color:inherit;font:inherit;box-shadow:0 0 0 1px var(--line);transition:transform .25s}
+.tile:hover{transform:translateY(-4px)}.tile .ph,.tile img{border-radius:0;aspect-ratio:4/3;width:100%;object-fit:cover;display:block}.tile img{transition:transform .4s}.tile:hover img{transform:scale(1.04)}
+.tile .cap{display:block;padding:12px 16px;font-size:.92rem}.tile .tc{display:block;color:var(--gold);font-size:.8rem}
+#lb{position:fixed;inset:0;background:#050d19ee;z-index:100;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px;color:#fff}
+#lb.open{display:flex}#lb img{max-width:min(94vw,1100px);max-height:76vh;object-fit:contain;border-radius:8px}#lb .ph{width:min(80vw,560px);aspect-ratio:4/3}
+#lb .lbtn{position:absolute;background:#ffffff1f;border:0;color:#fff;width:46px;height:46px;border-radius:50%;font-size:1.5rem;cursor:pointer}#lbX{top:14px;right:14px}#lbP{left:12px;top:50%}#lbN{right:12px;top:50%}
+footer{background:var(--navy);color:#cfd6e3;padding:48px 0 24px;font-size:.95rem}footer .cols{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between}footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}footer a{text-decoration:none}footer a:hover{color:var(--gold)}
+#toTop{position:fixed;right:18px;bottom:18px;display:none;background:var(--gold);color:var(--navy);border-radius:50%;width:44px;height:44px;border:0;cursor:pointer;font-size:1.2rem;z-index:40}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:10px 18px;border-radius:99px;display:none;z-index:60}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="#top" aria-label="DIVINE WORD home"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><path d="M14 3h4v8h8v4h-8v14h-4V15H6v-4h8z" fill="#c9a54a"/></svg>DIVINE WORD</a>
+  <ul id="menu"><li><a href="#top">Home</a></li><li><a href="#about">About</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#messages">Messages</a></li><li><a href="#videos">Videos</a></li><li><a href="#verse">Verse</a></li><li><a href="#contact">Contact</a></li></ul>
+  <div><button class="icon-btn" id="themeBtn" aria-label="Switch light or dark mode"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+  <button class="icon-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+</div></header>
+
+<main id="top">
+<div id="home">
+<section class="hero"><div class="wrap">
+  <p class="tag">God's Word. Truth. Hope. Life.</p>
+  <h1>Discover the Truth. Experience the Word. Live by Faith.</h1>
+  <p>Welcome to DIVINE WORD — a Bible-based Christian ministry dedicated to sharing God's Word, proclaiming the truth of Jesus Christ and inspiring people through faith, hope and love.</p>
+  <p><a class="btn" href="#messages">Explore Messages</a> <a class="btn ghost" id="ytHero" target="_blank" rel="noopener">Watch on YouTube</a></p>
+  <div class="verse" id="heroVerse"></div>
+</div></section>
+
+<section id="latest"><div class="wrap"><h2>Latest messages</h2><div class="grid" id="latestGrid"></div></div></section>
+
+<section class="alt" id="featured"><div class="wrap fv">
+  <h2>Watch Our Latest Messages</h2>
+  <p class="lead">Biblical teaching, spiritual encouragement and the life-changing Word of God.</p>
+  <div class="player" id="player"></div>
+  <div class="btns"><a class="btn" id="featBtn" href="https://www.youtube.com/watch?v=u32vrnPtJeY" target="_blank" rel="noopener">Watch on YouTube</a><a class="btn ghost" id="featSub" href="https://www.youtube.com/@Divinewordindia" target="_blank" rel="noopener">Subscribe to DIVINE WORD</a></div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <h2>About DIVINE WORD</h2>
+  <div class="grid">
+    <div class="card"><h3>Our Mission</h3><p>To share the Gospel of Jesus Christ, teach biblical truth, encourage believers and spread God's Word to people from every background.</p></div>
+    <div class="card"><h3>Our Vision</h3><p>To build a Bible-centered ministry that promotes faith, truth, love, hope and spiritual growth.</p></div>
+    <div class="card"><h3>What We Believe</h3><p>Our beliefs are centered on the Bible and on Jesus Christ. <!-- EDIT: add your own statement of faith here. --><span class="note">Francis: replace this line with your own statement of faith.</span></p></div>
+    <div class="card"><h3>Founder and Speaker</h3><p>Francis leads DIVINE WORD, teaching the Bible in Odia, Hindi and English. <!-- EDIT: add biography if you wish. --></p></div>
+    <div class="card"><h3>DIVINE WORD PRODUCTIONS</h3><p>The production brand of DIVINE WORD, creating Christian videos and songs from Odisha, India.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="founder"><div class="wrap founder">
+  <div class="portrait" id="fPortrait"></div>
+  <div><h2>Meet the founder</h2><p class="role">Francis · Founder &amp; Biblical Speaker, DIVINE WORD</p>
+  <blockquote>“Welcome to DIVINE WORD. I am Francis, the founder of this Bible-based ministry. My desire is to share the Word of God, proclaim the Gospel of Jesus Christ, encourage people through biblical teaching and inspire everyone to live according to God's truth.”</blockquote>
+  <a class="btn" href="#contact">Get in touch</a></div>
+</div></section>
+</div>
+
+<section id="votd" class="votd" aria-labelledby="vh"><div class="wrap"><h2 id="vh">Bible verse of the day</h2><blockquote id="vText"></blockquote><cite id="vRef"></cite><p><button class="btn ghost" id="vShare" style="color:#fff">Share verse</button></p></div></section>
+<span id="verse"></span>
+
+<section id="messages"><div class="wrap">
+  <h2>Message library</h2><p class="lead">Search by title or keyword, or filter by category. <span class="demo">Sample messages are demonstration content.</span></p>
+  <div class="tools"><input id="q" type="search" placeholder="Search messages" aria-label="Search messages"><select id="cat" aria-label="Filter by category"></select></div>
+  <div class="grid" id="libGrid"></div><p id="empty" class="note" hidden>No messages match. Try another word or category.</p>
+</div></section>
+
+<section id="reader"><div class="wrap"><article class="article" id="article"></article></div></section>
+
+<section id="gallery"><div class="wrap">
+  <h2>Moments of Faith &amp; Ministry</h2><p class="lead">Sharing God's Word, growing in faith and serving together.</p>
+  <div class="filters" id="galFilters" role="group" aria-label="Filter photos by category"></div>
+  <div class="gal" id="galGrid"></div>
+</div></section>
+
+<section class="alt" id="videos"><div class="wrap">
+  <h2>Videos and sermons</h2>
+  <div class="grid" id="vidGrid"></div>
+  <p><a class="btn" id="subBtn" target="_blank" rel="noopener">Subscribe on YouTube</a></p>
+</div></section>
+
+<section id="follow"><div class="wrap"><h2>Subscribe and follow</h2><p class="lead">New sermons and messages are shared on the DIVINE WORD YouTube channel.</p><a class="btn" id="followBtn" target="_blank" rel="noopener">DIVINE WORD on YouTube</a></div></section>
+
+<section class="alt" id="contact"><div class="wrap">
+  <h2>Contact us</h2>
+  <form id="cForm" novalidate>
+    <div><label for="n">Name</label><input id="n" required></div>
+    <div><label for="e">Email</label><input id="e" type="email" required></div>
+    <div><label for="s">Subject</label><input id="s" required></div>
+    <div><label for="m">Message</label><textarea id="m" rows="5" required></textarea></div>
+    <button class="btn" type="submit">Send message</button><div id="formMsg" role="status"></div>
+    <p class="note">A static HTML form cannot send email by itself. Connect a form service (such as Formspree) by setting <code>CONFIG.formEndpoint</code> below. Until then, messages are not sent.</p>
+  </form>
+  <p><a id="contactYt" target="_blank" rel="noopener">Visit our YouTube channel</a></p>
+</div></section>
+</main>
+
+<footer><div class="wrap"><div class="cols">
+  <div><div class="logo" style="color:#fff">DIVINE WORD</div><p style="max-width:34ch">A Bible-based Christian ministry sharing God's Word. Truth. Hope. Life.</p></div>
+  <ul><li><a href="#top">Home</a></li><li><a href="#about">About</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#messages">Messages</a></li><li><a href="#videos">Videos</a></li><li><a href="#contact">Contact</a></li><li><a id="footYt" target="_blank" rel="noopener">YouTube</a></li></ul>
+</div><p style="margin-top:32px">© 2026 DIVINE WORD. All Rights Reserved.</p></div></footer>
+<button id="toTop" aria-label="Back to top">↑</button><div id="toast" role="status"></div>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="lbtn" id="lbX" aria-label="Close">×</button><button class="lbtn" id="lbP" aria-label="Previous photo">‹</button><button class="lbtn" id="lbN" aria-label="Next photo">›</button><div id="lbBody"></div><p id="lbCap"></p></div>
+<noscript><p style="padding:20px;text-align:center">Please enable JavaScript to browse the message library. Visit our <a href="https://www.youtube.com/@Divinewordindia">YouTube channel</a>.</p></noscript>
+
+<script>
+/* =====================================================================
+   CONTENT – EDIT HERE. Everything on the site is driven by this object.
+   ADD a message: copy a {...} block in "messages", give it a new unique id.
+   EDIT: change any field.  DELETE: remove the whole {...} block (keep commas).
+   YouTube: put the video ID (the part after v= in a YouTube link) in videoId.
+   Featured video: set featuredVideo to the id of an entry in "videos".
+   Dates use YYYY-MM-DD. Category must match one in "categories".
+   ===================================================================== */
+const CONFIG = {
+  channelUrl: "https://www.youtube.com/@Divinewordindia",
+  formEndpoint: "",            // e.g. "https://formspree.io/f/xxxxxxx"
+  featuredVerse: 0,            // index in "verses" shown in the hero
+  featuredYoutubeId: "u32vrnPtJeY",   // homepage featured video: change this ID to swap the video
+  categories: ["Faith","Prayer","Salvation","Jesus Christ","Christian Life","Biblical Teaching","Spiritual Growth","Social Awareness","Hope and Encouragement"],
+  verses: [
+    {t:"For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",r:"John 3:16"},
+    {t:"Thy word is a lamp unto my feet, and a light unto my path.",r:"Psalm 119:105"},
+    {t:"Trust in the LORD with all thine heart; and lean not unto thine own understanding.",r:"Proverbs 3:5"},
+    {t:"Come unto me, all ye that labour and are heavy laden, and I will give you rest.",r:"Matthew 11:28"},
+    {t:"Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee.",r:"Isaiah 41:10"}
+  ],
+  /* FOUNDER + GALLERY: put your files in assets/images/ with these exact names.
+     Change "caption" and "category" to describe each real photo. Missing files show a placeholder. */
+  founderPhoto: "assets/images/francis-founder.jpg",
+  gallery: [
+    {src:"assets/images/ministry-01.jpg",category:"Church Gatherings",caption:"Add caption for ministry-01.jpg",alt:"Ministry photo 1"},
+    {src:"assets/images/ministry-02.jpg",category:"Prayer Meetings",caption:"Add caption for ministry-02.jpg",alt:"Ministry photo 2"},
+    {src:"assets/images/ministry-03.jpg",category:"Worship & Praise",caption:"Add caption for ministry-03.jpg",alt:"Ministry photo 3"},
+    {src:"assets/images/ministry-04.jpg",category:"Biblical Teaching",caption:"Add caption for ministry-04.jpg",alt:"Ministry photo 4"},
+    {src:"assets/images/ministry-05.jpg",category:"Ministry Activities",caption:"Add caption for ministry-05.jpg",alt:"Ministry photo 5"},
+    {src:"assets/images/ministry-06.jpg",category:"Special Events",caption:"Add caption for ministry-06.jpg",alt:"Ministry photo 6"}
+  ],
+  videos: [   // videoId "" = placeholder card
+    {id:"v1",title:"Sample sermon 1 (add your video ID)",videoId:""},
+    {id:"v2",title:"Sample sermon 2 (add your video ID)",videoId:""},
+    {id:"v3",title:"Sample sermon 3 (add your video ID)",videoId:""}
+  ],
+  messages: [   // ALL SAMPLES – demonstration content, replace with your own
+    {id:"faith-in-the-word",title:"Faith That Rests on the Word",category:"Faith",ref:"Romans 10:17",date:"2026-11-01",
+     desc:"How faith grows when we listen to God's Word.",
+     body:["This is demonstration content. Replace it with your own message.","Faith is not a feeling. Scripture teaches that faith comes by hearing, and hearing by the word of God."],
+     scriptures:["Romans 10:17","Hebrews 11:1"]},
+    {id:"prayer-and-patience",title:"Praying and Waiting on God",category:"Prayer",ref:"Philippians 4:6",date:"2026-11-08",
+     desc:"Bringing every need to God with thanksgiving.",
+     body:["This is demonstration content. Replace it with your own message.","Paul invites believers to bring everything to God in prayer, with thanksgiving."],
+     scriptures:["Philippians 4:6","Matthew 7:7"]},
+    {id:"the-gift-of-salvation",title:"The Gift of Salvation",category:"Salvation",ref:"Ephesians 2:8",date:"2026-11-15",
+     desc:"Grace received through faith in Jesus Christ.",
+     body:["This is demonstration content. Replace it with your own message.","Salvation is described in Scripture as a gift of God's grace, received through faith."],
+     scriptures:["Ephesians 2:8","John 3:16"]},
+    {id:"come-and-rest",title:"Come to Jesus and Find Rest",category:"Hope and Encouragement",ref:"Matthew 11:28",date:"2026-11-22",
+     desc:"An invitation to the weary and burdened.",
+     body:["This is demonstration content. Replace it with your own message.","Jesus invites all who are weary to come to him."],
+     scriptures:["Matthew 11:28"]}
+  ]
+};
+
+/* ============ Code below: no need to edit ============ */
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt=d=>new Date(d+"T00:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});
+const toast=t=>{const e=$("#toast");e.textContent=t;e.style.display="block";setTimeout(()=>e.style.display="none",2200)};
+async function share(title,text,url){
+  try{ if(navigator.share){await navigator.share({title,text,url});return} }catch(e){ if(e.name==="AbortError")return }
+  try{ await navigator.clipboard.writeText(url||text); toast("Link copied") }catch(e){ prompt("Copy this:",url||text) }
+}
+// links to YouTube
+["ytHero","subBtn","followBtn","featSub","footYt","contactYt"].forEach(i=>$("#"+i).href=CONFIG.channelUrl);
+// theme
+const root=document.documentElement;
+root.dataset.theme=localStorage.getItem("dw-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");
+$("#themeBtn").onclick=()=>{root.dataset.theme=root.dataset.theme==="dark"?"light":"dark";try{localStorage.setItem("dw-theme",root.dataset.theme)}catch(e){}};
+// mobile menu
+$("#menuBtn").onclick=e=>{const o=$("#menu").classList.toggle("open");e.currentTarget.setAttribute("aria-expanded",o)};
+$("#menu").onclick=e=>{if(e.target.tagName==="A")$("#menu").classList.remove("open")};
+// verses
+const V=CONFIG.verses, fv=V[CONFIG.featuredVerse]||V[0];
+$("#heroVerse").innerHTML=`“${esc(fv.t)}”<br><small>— ${esc(fv.r)}</small>`;
+const dv=V[Math.floor(Date.now()/864e5)%V.length];
+$("#vText").textContent="“"+dv.t+"”";$("#vRef").textContent=dv.r;
+$("#vShare").onclick=()=>share("Bible verse",`“${dv.t}” — ${dv.r}`,location.href.split("#")[0]);
+// message cards
+const M=CONFIG.messages.slice().sort((a,b)=>b.date.localeCompare(a.date));
+const card=m=>`<article class="card"><span class="chip">${esc(m.category)}</span><h3>${esc(m.title)}</h3><div class="meta">${esc(m.ref)} · ${fmt(m.date)}</div><p>${esc(m.desc)}</p><a class="btn" href="#/message/${encodeURIComponent(m.id)}">Read more</a></article>`;
+$("#latestGrid").innerHTML=M.slice(0,3).map(card).join("");
+$("#cat").innerHTML='<option value="">All categories</option>'+CONFIG.categories.map(c=>`<option>${esc(c)}</option>`).join("");
+function renderLib(){
+  const q=$("#q").value.trim().toLowerCase(),c=$("#cat").value;
+  const r=M.filter(m=>(!c||m.category===c)&&(!q||[m.title,m.desc,m.ref,m.category,...m.body].join(" ").toLowerCase().includes(q)));
+  $("#libGrid").innerHTML=r.map(card).join("");$("#empty").hidden=r.length>0;
+}
+$("#q").oninput=renderLib;$("#cat").onchange=renderLib;renderLib();
+// videos
+const thumb=v=>`<div class="video">${v.videoId?`<img loading="lazy" src="https://img.youtube.com/vi/${esc(v.videoId)}/hqdefault.jpg" alt="${esc(v.title)}">`:""}<span>${esc(v.title)}</span></div>`;
+const link=v=>v.videoId?"https://www.youtube.com/watch?v="+encodeURIComponent(v.videoId):CONFIG.channelUrl;
+const fid=CONFIG.featuredYoutubeId;
+{const f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(fid);f.title="DIVINE WORD featured video";
+ f.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";f.referrerPolicy="strict-origin-when-cross-origin";f.allowFullscreen=true;f.loading="lazy";$("#player").appendChild(f);
+ $("#featBtn").href="https://www.youtube.com/watch?v="+encodeURIComponent(fid)}
+$("#vidGrid").innerHTML=CONFIG.videos.map(v=>`<a href="${link(v)}" target="_blank" rel="noopener" style="text-decoration:none">${thumb(v)}</a>`).join("");
+// reader (hash routing: #/message/<id>)
+function route(){
+  const h=decodeURIComponent(location.hash),m=h.startsWith("#/message/")&&M.find(x=>x.id===h.slice(10));
+  $("#home").style.display=$("#reader").style.display=""; 
+  ["votd","gallery","messages","videos","follow","contact"].forEach(i=>$("#"+i).style.display=m?"none":"");
+  $("#home").style.display=m?"none":"";$("#reader").style.display=m?"block":"none";
+  if(!m)return;
+  const rel=M.filter(x=>x.id!==m.id&&x.category===m.category).concat(M.filter(x=>x.id!==m.id&&x.category!==m.category)).slice(0,3);
+  $("#article").innerHTML=`<p><a href="#messages">← All messages</a></p><span class="chip">${esc(m.category)}</span><h1>${esc(m.title)}</h1><div class="meta">${esc(m.ref)} · ${fmt(m.date)}</div>
+  <div class="actions"><button class="btn" id="shBtn">Share</button><button class="btn ghost" id="cpBtn">Copy link</button></div>
+  ${m.body.map(p=>`<p>${esc(p)}</p>`).join("")}<blockquote>${m.scriptures.map(esc).join(" · ")}</blockquote>
+  <h3>Related messages</h3><div class="grid" style="font-family:var(--sans)">${rel.map(card).join("")}</div>`;
+  $("#shBtn").onclick=()=>share(m.title,m.desc,location.href);
+  $("#cpBtn").onclick=()=>navigator.clipboard.writeText(location.href).then(()=>toast("Link copied"),()=>prompt("Copy this link:",location.href));
+  document.title=m.title+" – DIVINE WORD";scrollTo(0,0);
+}
+addEventListener("hashchange",route);route();
+// image helper: graceful placeholder if the file is missing
+function img(src,alt,lazy){const i=new Image();i.alt=alt;if(lazy)i.loading="lazy";i.decoding="async";i.src=src;
+  i.onerror=()=>{const d=document.createElement("div");d.className="ph";d.setAttribute("role","img");d.setAttribute("aria-label",alt+" (photo not added yet)");d.textContent="Photo coming soon";i.replaceWith(d)};return i}
+$("#fPortrait").appendChild(img(CONFIG.founderPhoto,"Francis, Founder and Biblical Speaker of DIVINE WORD, seated at a microphone in a studio"));
+// gallery
+const G=CONFIG.gallery;let gSel="All",gView=[],gI=0,gOpener=null;
+function renderGal(){
+  gView=G.filter(g=>gSel==="All"||g.category===gSel);const grid=$("#galGrid");grid.innerHTML="";
+  gView.forEach((g,i)=>{const b=document.createElement("button");b.className="tile";b.setAttribute("aria-label","Enlarge: "+g.caption);
+    b.appendChild(img(g.src,g.alt,true));const c=document.createElement("span");c.className="cap";c.innerHTML=`<span class="tc">${esc(g.category)}</span>${esc(g.caption)}`;b.appendChild(c);
+    b.onclick=()=>openLb(i,b);grid.appendChild(b)});
+  $("#galFilters").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c===gSel));
+}
+$("#galFilters").innerHTML=["All",...new Set(G.map(g=>g.category))].map(c=>`<button data-c="${esc(c)}" aria-pressed="false">${esc(c)}</button>`).join("");
+$("#galFilters").onclick=e=>{if(e.target.dataset.c){gSel=e.target.dataset.c;renderGal()}};renderGal();
+function showLb(){const g=gView[gI];$("#lbBody").replaceChildren(img(g.src,g.alt));$("#lbCap").textContent=g.category+": "+g.caption;$("#lbP").hidden=$("#lbN").hidden=gView.length<2}
+function openLb(i,el){gI=i;gOpener=el;$("#lb").classList.add("open");document.body.style.overflow="hidden";showLb();$("#lbX").focus()}
+function closeLb(){$("#lb").classList.remove("open");document.body.style.overflow="";if(gOpener)gOpener.focus()}
+const step=d=>{gI=(gI+d+gView.length)%gView.length;showLb()};
+$("#lbX").onclick=closeLb;$("#lbP").onclick=()=>step(-1);$("#lbN").onclick=()=>step(1);
+$("#lb").onclick=e=>{if(e.target.id==="lb")closeLb()};
+addEventListener("keydown",e=>{if(!$("#lb").classList.contains("open"))return;
+  if(e.key==="Escape")closeLb();else if(e.key==="ArrowLeft")step(-1);else if(e.key==="ArrowRight")step(1);
+  else if(e.key==="Tab"){const f=[...$("#lb").querySelectorAll("button:not([hidden])")],i=f.indexOf(document.activeElement);e.preventDefault();f[(i+(e.shiftKey?-1:1)+f.length)%f.length].focus()}});
+let tx=0;$("#lb").addEventListener("touchstart",e=>tx=e.touches[0].clientX,{passive:true});
+$("#lb").addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)step(d<0?1:-1)});
+// contact form
+$("#cForm").onsubmit=async e=>{
+  e.preventDefault();const f=e.target,msg=$("#formMsg");
+  if(!f.checkValidity()||![...f.elements].filter(x=>x.required).every(x=>x.value.trim())){msg.textContent="Please fill in every field with a valid email.";return}
+  if(!CONFIG.formEndpoint){msg.textContent="Form not connected yet: no message was sent. See the note below.";return}
+  try{const r=await fetch(CONFIG.formEndpoint,{method:"POST",headers:{Accept:"application/json","Content-Type":"application/json"},body:JSON.stringify({name:$("#n").value,email:$("#e").value,subject:$("#s").value,message:$("#m").value})});
+    if(!r.ok)throw 0;f.reset();msg.textContent="Thank you. Your message was sent."}catch(x){msg.textContent="Sending failed. Please try again later."}
+};
+// back to top
+addEventListener("scroll",()=>$("#toTop").style.display=scrollY>600?"block":"none");
+$("#toTop").onclick=()=>scrollTo({top:0,behavior:"smooth"});
+</script>
+<!--
+=========================== HOSTING GUIDE ===========================
+1. SAVE: keep this file named exactly index.html.
+2. GITHUB: create a free account → New repository (e.g. divinewordindia) → Public →
+   "uploading an existing file" → drag index.html (and CNAME, below) → Commit.
+3. PAGES: repo Settings → Pages → Source: "Deploy from a branch" → Branch: main, folder: / (root) → Save.
+4. CUSTOM DOMAIN: add a text file named CNAME (no extension) containing one line:  www.divinewordindia.com
+   Then in Settings → Pages → Custom domain, enter www.divinewordindia.com and Save.
+   At your domain registrar (BigRock) DNS:
+     • CNAME  www  →  <your-github-username>.github.io
+     • A records for the bare domain (divinewordindia.com) → 185.199.108.153, 185.199.109.153,
+       185.199.110.153, 185.199.111.153   (confirm in GitHub's docs: "Managing a custom domain for GitHub Pages")
+   Remove any old A/CNAME records for www or @ that point elsewhere (e.g. Lovable).
+5. HTTPS: after DNS updates (minutes to 24 hours), tick "Enforce HTTPS" in Settings → Pages.
+6. PHOTOS: upload the assets/images/ folder (francis-founder.jpg, ministry-01.jpg to ministry-06.jpg), each ideally under 300 KB and about 1600px wide. In GitHub: Add file > Upload files, and drag the whole assets folder.
+7. LINK PREVIEWS: no other images are required. For link previews add og-image.jpg (1200x630) beside index.html
+   and uncomment the og:image line near the top.
+=====================================================================
+-->
+</body>
+</html>
